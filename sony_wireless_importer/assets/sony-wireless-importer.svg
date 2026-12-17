@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3050"/>
+      <stop offset="1" stop-color="#141726"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b8def"/>
+      <stop offset="1" stop-color="#3ddc97"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="none" stroke="#3a4066" stroke-width="3"/>
+
+  <!-- camera body -->
+  <rect x="52" y="96" width="152" height="96" rx="16" fill="#e8eaf2"/>
+  <rect x="86" y="78" width="52" height="26" rx="8" fill="#e8eaf2"/>
+  <rect x="150" y="84" width="26" height="16" rx="5" fill="#9aa0b4"/>
+
+  <!-- lens -->
+  <circle cx="128" cy="144" r="34" fill="#1d1f27"/>
+  <circle cx="128" cy="144" r="26" fill="url(#accent)"/>
+  <circle cx="128" cy="144" r="15" fill="#1d1f27"/>
+  <circle cx="120" cy="136" r="5" fill="#e8eaf2" opacity="0.85"/>
+
+  <!-- wifi arcs above the camera -->
+  <g fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round">
+    <path d="M170 58 A 44 44 0 0 1 202 70"/>
+    <path d="M166 40 A 66 66 0 0 1 214 62"/>
+  </g>
+  <circle cx="160" cy="64" r="7" fill="#3ddc97"/>
+</svg>
